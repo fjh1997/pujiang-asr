@@ -1,0 +1,53 @@
+# Whisper-small + LoRA，适配 RTX 2060 SUPER 8GB
+
+model_name_or_path: openai/whisper-small
+language: chinese
+task: transcribe
+
+# 数据
+train_manifest: data/manifests/train.jsonl
+eval_manifest: data/manifests/valid.jsonl
+audio_column: audio
+text_column: text
+
+# LoRA
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - out_proj
+  - fc1
+  - fc2
+
+# 训练（8GB 安全档）
+output_dir: outputs/lora-small
+num_train_epochs: 6
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 16
+learning_rate: 1.0e-4
+warmup_ratio: 0.05
+fp16: true
+gradient_checkpointing: true
+max_audio_seconds: 30
+logging_steps: 10
+eval_strategy: steps
+eval_steps: 100
+save_steps: 100
+save_total_limit: 2
+load_best_model_at_end: true
+metric_for_best_model: cer
+greater_is_better: false
+predict_with_generate: true
+generation_max_length: 225
+dataloader_num_workers: 2
+seed: 42
+
+# 显存再紧可改 true（需 bitsandbytes）
+load_in_8bit: false
+
+# 推理
+infer_checkpoint: outputs/lora-small/best

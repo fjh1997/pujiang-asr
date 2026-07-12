@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>浦江话采集标注台</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="bg"></div>
+  <header class="top">
+    <div class="brand">
+      <p class="brand-mark">浦江话</p>
+      <h1>采集标注台</h1>
+    </div>
+    <div class="stats" id="stats">
+      <div><span id="statCount">0</span><small>条</small></div>
+      <div><span id="statMin">0</span><small>分钟</small></div>
+      <div><span id="statPending">0</span><small>排队</small></div>
+    </div>
+  </header>
+
+  <main class="layout">
+    <section class="panel setup">
+      <h2>说话人</h2>
+      <div class="grid2">
+        <label>编号
+          <input id="speaker" value="S001" placeholder="S001" />
+        </label>
+        <label>场景
+          <select id="scene">
+            <option value="read">朗读 read</option>
+            <option value="dialogue">对话 dialogue</option>
+          </select>
+        </label>
+        <label>性别
+          <select id="gender">
+            <option value="">未填</option>
+            <option>M</option>
+            <option>F</option>
+          </select>
+        </label>
+        <label>年龄段
+          <select id="age">
+            <option value="">未填</option>
+            <option>儿童</option>
+            <option>青年</option>
+            <option>中年</option>
+            <option>老年</option>
+          </select>
+        </label>
+        <label class="span2">乡镇/备注
+          <input id="town" placeholder="如：浦阳街道" />
+        </label>
+      </div>
+      <label class="check">
+        <input type="checkbox" id="noisy" /> 环境较嘈杂
+      </label>
+      <button type="button" class="ghost" id="btnSaveSpeaker">保存说话人信息</button>
+    </section>
+
+    <section class="panel record">
+      <div class="mode-tabs">
+        <button type="button" class="tab active" data-mode="read">朗读模式</button>
+        <button type="button" class="tab" data-mode="free">自由说模式</button>
+      </div>
+
+      <div id="readPane">
+        <p class="hint">用<strong>浦江话</strong>朗读下面的普通话句子。保存后文本即作为训练标签。</p>
+        <div class="prompt-box" id="promptBox">加载提示句…</div>
+        <div class="prompt-nav">
+          <button type="button" class="ghost" id="btnPrev">上一句</button>
+          <span id="promptIdx">0 / 0</span>
+          <button type="button" class="ghost" id="btnNext">下一句 / 跳过</button>
+        </div>
+      </div>
+
+      <div id="freePane" class="hidden">
+        <p class="hint">用浦江话自由说一段（2–15 秒），停下后填写<strong>普通话意思</strong>。</p>
+        <label>普通话转写
+          <textarea id="freeText" rows="3" placeholder="听成普通话后写在这里…"></textarea>
+        </label>
+      </div>
+
+      <div class="meter">
+        <canvas id="meter" width="640" height="56"></canvas>
+        <div class="timer" id="timer">00:00</div>
+      </div>
+
+      <div class="rec-actions">
+        <button type="button" class="primary" id="btnRec">开始录音</button>
+        <button type="button" class="ghost" id="btnPlay" disabled>回放</button>
+        <button type="button" class="accent" id="btnSave" disabled>保存并下一句</button>
+        <button type="button" class="danger ghost" id="btnDiscard" disabled>丢弃</button>
+      </div>
+      <p class="status" id="status">请允许浏览器使用麦克风</p>
+    </section>
+
+    <section class="panel list">
+      <div class="list-head">
+        <h2>最近录音</h2>
+        <button type="button" class="ghost" id="btnRefresh">刷新</button>
+      </div>
+      <div id="recList" class="rec-list"></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    参考 AudioCrowd / SpeechCollector 的采集流程 · 数据写入 <code>data/raw</code> + <code>data/manifests/labels.csv</code>
+  </footer>
+  <script src="/static/app.js"></script>
+</body>
+</html>

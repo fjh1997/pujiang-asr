@@ -1,0 +1,67 @@
+{
+  "n": 10,
+  "baseline_cer": 0.6231884057971014,
+  "finetuned_cer": 0.572463768115942,
+  "details": [
+    {
+      "ref": "山上的空气很新鲜。",
+      "baseline": "撒個困奇味,是聖系",
+      "finetuned": "我早点睡觉，想睡一会儿。",
+      "audio": "data/wav/S001/20260712_075429_9a6ba648.wav"
+    },
+    {
+      "ref": "河里的水清得很。",
+      "baseline": "VLG序位是正",
+      "finetuned": "月亮的蓄子是轻的。",
+      "audio": "data/wav/S001/20260712_075452_3e1cd23a.wav"
+    },
+    {
+      "ref": "隔壁老李今天出门了。",
+      "baseline": "謝謝您",
+      "finetuned": "感谢你了，我会找你。",
+      "audio": "data/wav/S001/20260712_075504_80ed5b89.wav"
+    },
+    {
+      "ref": "把灯打开，房间太暗。",
+      "baseline": "這就淡白看了惡惡為時霧凝",
+      "finetuned": "这件事等下打烊也许是误会。",
+      "audio": "data/wav/S001/20260712_075530_4d540295.wav"
+    },
+    {
+      "ref": "苹果比香蕉好吃。",
+      "baseline": "品個比秀價豐富",
+      "finetuned": "品贵比手架好着。",
+      "audio": "data/wav/S001/20260712_075540_42ec4552.wav"
+    },
+    {
+      "ref": "你喜欢吃辣吗？",
+      "baseline": "你活性在老嗎?",
+      "finetuned": "你会儿，谢谢老妈。",
+      "audio": "data/wav/S001/20260712_075547_27926196.wav"
+    },
+    {
+      "ref": "我不太会说普通话。",
+      "baseline": "啊,不然,我又普通啊",
+      "finetuned": "我帮你拿个普通话。",
+      "audio": "data/wav/S001/20260712_075559_56053efb.wav"
+    },
+    {
+      "ref": "慢慢讲，我听得懂。",
+      "baseline": "各位,我們會更加努力",
+      "finetuned": "搞不好听得懂。",
+      "audio": "data/wav/S001/20260712_075606_51692721.wav"
+    },
+    {
+      "ref": "先吃饭，再说别的。",
+      "baseline": "下個時間再過程",
+      "finetuned": "下次见，再说一遍。",
+      "audio": "data/wav/S001/20260712_075620_8dd796db.wav"
+    },
+    {
+      "ref": "回家的路还远吗？",
+      "baseline": "去带元炉 鱼鱼吗",
+      "finetuned": "去车车路 我亦没有。",
+      "audio": "data/wav/S001/20260712_075634_6d09120d.wav"
+    }
+  ]
+}

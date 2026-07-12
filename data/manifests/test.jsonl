@@ -1,0 +1,10 @@
+{"audio": "data/wav/S001/20260712_075429_9a6ba648.wav", "text": "山上的空气很新鲜。", "speaker": "S001", "split": "test", "duration": 4.08, "meta": {"scene": "read", "noisy": false}}
+{"audio": "data/wav/S001/20260712_075452_3e1cd23a.wav", "text": "河里的水清得很。", "speaker": "S001", "split": "test", "duration": 2.52, "meta": {"scene": "read", "noisy": false}}
+{"audio": "data/wav/S001/20260712_075504_80ed5b89.wav", "text": "隔壁老李今天出门了。", "speaker": "S001", "split": "test", "duration": 3.48, "meta": {"scene": "read", "noisy": false}}
+{"audio": "data/wav/S001/20260712_075530_4d540295.wav", "text": "把灯打开，房间太暗。", "speaker": "S001", "split": "test", "duration": 3.78, "meta": {"scene": "read", "noisy": false}}
+{"audio": "data/wav/S001/20260712_075540_42ec4552.wav", "text": "苹果比香蕉好吃。", "speaker": "S001", "split": "test", "duration": 3.06, "meta": {"scene": "read", "noisy": false}}
+{"audio": "data/wav/S001/20260712_075547_27926196.wav", "text": "你喜欢吃辣吗？", "speaker": "S001", "split": "test", "duration": 2.1, "meta": {"scene": "read", "noisy": false}}
+{"audio": "data/wav/S001/20260712_075559_56053efb.wav", "text": "我不太会说普通话。", "speaker": "S001", "split": "test", "duration": 3.3, "meta": {"scene": "read", "noisy": false}}
+{"audio": "data/wav/S001/20260712_075606_51692721.wav", "text": "慢慢讲，我听得懂。", "speaker": "S001", "split": "test", "duration": 2.94, "meta": {"scene": "read", "noisy": false}}
+{"audio": "data/wav/S001/20260712_075620_8dd796db.wav", "text": "先吃饭，再说别的。", "speaker": "S001", "split": "test", "duration": 3.36, "meta": {"scene": "read", "noisy": false}}
+{"audio": "data/wav/S001/20260712_075634_6d09120d.wav", "text": "回家的路还远吗？", "speaker": "S001", "split": "test", "duration": 2.82, "meta": {"scene": "read", "noisy": false}}

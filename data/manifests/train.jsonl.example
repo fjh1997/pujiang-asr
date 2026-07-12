@@ -1,0 +1,2 @@
+{"audio": "data/wav/examples/demo_001.wav", "text": "今天天气真好，出去走走舒服", "speaker": "S001", "split": "train", "duration": 3.5, "meta": {"scene": "read", "noisy": false}}
+{"audio": "data/wav/examples/demo_002.wav", "text": "你到哪里去", "speaker": "S002", "split": "train", "duration": 2.1, "meta": {"scene": "dialogue", "noisy": false}}
